@@ -1,0 +1,202 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+@keyframes pulseGlow {
+  0% { box-shadow: 0 0 0px #A27B5C; }
+  50% { box-shadow: 0 0 15px #A27B5C; }
+  100% { box-shadow: 0 0 0px #A27B5C; }
+}
+
+#hire-btn {
+  animation: pulseGlow 3s infinite;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Ripple */
+.ripple-effect {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.4);
+    transform: scale(0);
+    animation: ripple-animation 0.6s linear;
+    pointer-events: none;
+}
+
+@keyframes ripple-animation {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+/* Neon glow on overlay */
+.project-overlay.active {
+    box-shadow: 0 0 30px #A27B5C, 0 0 50px #FFD700;
+}
+
+
+
+
+
+
+
+
+
+
+/* For the welcome to the screen anmation code */
+/* Slide In / Out Keyframes */
+@keyframes slideIn {
+    0% { transform: translateY(-50px) scale(0.8); opacity: 0; }
+    100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+@keyframes slideOut {
+    0% { transform: translateY(0) scale(1); opacity: 1; }
+    100% { transform: translateY(-50px) scale(0.8); opacity: 0; }
+}
+
+/* Animate classes */
+.animate-slide-in {
+    animation: slideIn 0.5s ease forwards;
+}
+.animate-slide-out {
+    animation: slideOut 0.5s ease forwards;
+}
+
+
+/* For the welcome to the screen anmation code */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Hero section code imgae border animation */
+
+@keyframes borderMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.animate-borderMove {
+    background-size: 300% 300%;
+    animation: borderMove 6s ease infinite;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Hero section code for adding background Particle */
+.hero-section {
+    background: #0f0f0f;
+    position: relative;
+}
+
+#particles-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+@keyframes borderMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.animate-borderMove {
+    background-size: 300% 300%;
+    animation: borderMove 6s ease infinite;
+}
+/* Hero section code for adding background Particle End */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* About section particle code animation  */
+
+#about {
+    position: relative;
+}
+
+#about-particles {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+
+
+
+
+
+/* project section code is now started */
+
+.ripple-circle {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 50%;
+  transform: scale(0);
+  animation: ripple 0.6s linear;
+  pointer-events: none;
+}
+
+@keyframes ripple {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}

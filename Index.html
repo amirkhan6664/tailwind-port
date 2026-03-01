@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <!-- Style.css linked -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- google icons cnd linked -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+    <!-- Aos animation cdn both linked -->
+     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+
+
+   
+</head>
+<body class="bg-[#222831] " >
+    
+
+
+<!-- Welcome Popup model -->
+ 
+ <div id="welcomeModal" class="fixed inset-0 bg-black/70 flex items-center justify-center z-50  opacity-0 transition-opacity duration-500">
+
+        <div id="modalContent" 
+            class="relative bg-[#222831] rounded-3xl shadow-[0_0_20px_#A27B5C,0_0_40px_#FFD700] min-h-[400px] w-full max-w-xl mx-4 p-8 
+                    flex flex-col items-center justify-center transform scale-75 transition-all duration-500">
+
+            <!-- Close Button -->
+            <button id="closeModal" 
+                    class="absolute top-4 right-4 text-[#A27B5C] hover:text-[#FFD700] text-3xl font-bold cursor-pointer transition-transform hover:rotate-90">&times;
+            </button>
+
+            <!-- Welcome Icon -->
+            <div class="bg-gradient-to-r from-[#A27B5C] to-[#FFD700] p-5 rounded-full mb-6 animate-bounce shadow-[0_0_30px_#FFD700,0_0_60px_#A27B5C]">
+                <i class="fas fa-smile-beam text-5xl text-white"></i>
+            </div>
+
+            <!-- Welcome Text -->
+            <h2 class="text-4xl font-extrabold text-[#A27B5C] mb-3 text-center animate-pulse">Welcome, Dear!</h2>
+            <p class="text-lg text-[#FFD700] text-center mb-6">We are thrilled to have you back on our website.</p>
+
+            <!-- Action Button -->
+            <button id="exploreBtn" 
+                    class="bg-[#A27B5C] hover:bg-[#FFD700] text-black font-semibold py-2 px-6 rounded-full cursor-pointer transition-all duration-300 hover:scale-110 hover:shadow-[0_0_20px_#FFD700,0_0_40px_#A27B5C]">
+                Explore Now
+            </button>
+
+        </div>
+    </div>
+   
+
+
+<!-- Welcome Popup end -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--  NAVBAR is started  -->
+      
+    <nav class="fixed w-full z-50 bg-[#393E46]/80 backdrop-blur-md shadow-lg">
+            <div class="px-8 mx-auto ">
+                <div class="flex justify-between items-center h-20">
+
+                    <!-- Logo -->
+                    <div class="flex-shrink-0 px-0">
+                        <img class="h-25 w-25 rounded-full hover:scale-105 transition-transform duration-300"
+                            src="logo.png" alt="Logo">
+                    </div>
+
+                    <!-- Desktop Menu -->
+                    <div class="hidden md:flex space-x-8 items-center font-semibold text-white">
+                        <a href="#home" class="relative group px-2 py-1 hover:text-[#A27B5C] transition-all duration-1000 hover:scale-y-100">
+                            Home
+                            <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-[#A27B5C] transition-all group-hover:w-full"></span>
+                        </a>
+                        <a href="#about" class="relative group px-2 py-1 hover:text-[#A27B5C] transition-all duration-1000 hover:scale-y-100">
+                            About
+                            <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-[#A27B5C] transition-all group-hover:w-full"></span>
+                        </a>
+                        <a href="#skills" class="relative group px-2 py-1 hover:text-[#A27B5C] transition-all duration-1000 hover:scale-y-100">
+                            Skills
+                            <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-[#A27B5C] transition-all group-hover:w-full"></span>
+                        </a>
+                        <a href="#projects" class="relative group px-2 py-1 hover:text-[#A27B5C] transition-all duration-1000 hover:scale-y-100">
+                            Projects
+                            <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-[#A27B5C] transition-all group-hover:w-full"></span>
+                        </a>
+                        <a href="#contact" class="relative group px-2 py-1 hover:text-[#A27B5C] transition-all duration-1000 hover:scale-y-100">
+                            Contact
+                            <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-[#A27B5C] transition-all group-hover:w-full"></span>
+                        </a>
+
+                       <!-- Hire Me Button -->
+                        <a href="#contact" id="hire-btn" class="relative inline-flex items-center justify-center px-6 py-2
+                            rounded-full border-2 border-[#A27B5C] text-[#A27B5C]
+                            font-semibold tracking-wide
+                            transition-all duration-300
+                            hover:bg-[#A27B5C] hover:text-white
+                            hover:shadow-[0_0_25px_#A27B5C]
+                            overflow-hidden group">
+
+                            <!-- Glowing Ping Overlay -->
+                            <span class="absolute inset-0 rounded-full bg-white opacity-0 group-hover:opacity-20 group-hover:animate-ping transition-opacity duration-300"></span>
+
+                            <!-- Button Content -->
+                            <span class="relative z-10 flex items-center gap-2">
+                                <i class="fas fa-briefcase"></i>
+                                Hire Me
+                            </span>
+                        </a>
+                    </div>
+
+
+
+
+
+
+
+
+
+                    
+                    <!-- Mobile Menu Button -->
+                    <div class="md:hidden flex items-center">
+                        <button id="menu-btn" class="focus:outline-none">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h16M4 18h16"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+
+
+
+
+
+
+
+            <!-- Mobile Menu -->
+
+
+            <div id="mobile-menu" class="hidden md:hidden bg-[#1f242b]/95 backdrop-blur-xl px-6 py-8 space-y-4 border-t border-white/10">
+
+        <!-- Nav Links -->
+        <a href="#home" class="block w-full text-center py-3 rounded-xl 
+                bg-white/5 border border-white/10 
+                text-gray-200 font-medium tracking-wide
+                hover:text-white 
+                hover:bg-gradient-to-r hover:from-[#0F828C]/20 hover:to-[#A27B5C]/20
+                hover:border-[#0F828C]
+                hover:shadow-[0_0_20px_#0F828C]
+                transition-all duration-300">Home</a>
+
+        <a href="#about" 
+        class="block w-full text-center py-3 rounded-xl 
+                bg-white/5 border border-white/10 
+                text-gray-200 font-medium tracking-wide
+                hover:text-white 
+                hover:bg-gradient-to-r hover:from-[#0F828C]/20 hover:to-[#A27B5C]/20
+                hover:border-[#0F828C]
+                hover:shadow-[0_0_20px_#0F828C]
+                transition-all duration-300">
+            About
+        </a>
+
+        <a href="#skills" 
+        class="block w-full text-center py-3 rounded-xl 
+                bg-white/5 border border-white/10 
+                text-gray-200 font-medium tracking-wide
+                hover:text-white 
+                hover:bg-gradient-to-r hover:from-[#0F828C]/20 hover:to-[#A27B5C]/20
+                hover:border-[#0F828C]
+                hover:shadow-[0_0_20px_#0F828C]
+                transition-all duration-300">
+            Skills
+        </a>
+
+        <a href="#projects" 
+        class="block w-full text-center py-3 rounded-xl 
+                bg-white/5 border border-white/10 
+                text-gray-200 font-medium tracking-wide
+                hover:text-white 
+                hover:bg-gradient-to-r hover:from-[#0F828C]/20 hover:to-[#A27B5C]/20
+                hover:border-[#0F828C]
+                hover:shadow-[0_0_20px_#0F828C]
+                transition-all duration-300">
+            Projects
+        </a>
+
+        <a href="#contact" 
+        class="block w-full text-center py-3 rounded-xl 
+                bg-white/5 border border-white/10 
+                text-gray-200 font-medium tracking-wide
+                hover:text-white 
+                hover:bg-gradient-to-r hover:from-[#0F828C]/20 hover:to-[#A27B5C]/20
+                hover:border-[#0F828C]
+                hover:shadow-[0_0_20px_#0F828C]
+                transition-all duration-300">
+            Contact
+        </a>
+
+        <!-- Premium Hire Me Button -->
+        <a href="#contact" 
+        class="block w-full text-center py-3 mt-4 rounded-xl 
+                bg-gradient-to-r from-[#0F828C] to-[#A27B5C]
+                text-white font-semibold tracking-wider
+                shadow-[0_0_20px_#0F828C]
+                hover:shadow-[0_0_35px_#A27B5C]
+                hover:scale-105
+                transition-all duration-300">
+            Hire Me
+        </a>
+
+            </div>
+           
+    </nav>
+
+<!--  NAVBAR  code is End -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Hero Section code is started -->
+
+    <section id="home" class="pt-28 pb-10 min-h-screen flex items-center relative overflow-hidden">
+
+                <!-- Particles Canvas -->
+                <canvas id="particles-canvas"></canvas>
+
+                <div class=" mx-auto px-6 flex flex-col-reverse md:flex-row md:px-15 items-center justify-between w-full relative z-10">
+
+                    <!-- Left Content -->
+                    <div class="w-full md:w-1/2 text-center md:text-left mt-10 md:mt-0">
+                        <h3 class="text-2xl md:text-3xl font-bold text-white">Hi,</h3>
+
+                        <h1 class="text-4xl md:text-7xl font-bold mt-3 text-white">
+                            I'm <span class="text-[#A27B5C]">Amir Aziz</span>
+                        </h1>
+
+                        <p data-aos="zoom-in-up" class="mt-4 text-justify line-height-5 text-1xl text-gray-300 leading-relaxed max-w-lg mx-auto md:mx-0  ">
+                         Front-End Developer and Software Engineering graduate specializing in HTML, CSS, JavaScript, Tailwind CSS, React.js, GitHub, and Firebase. I build responsive, high-performance, and visually stunning web applications that combine clean code with elegant design. 
+                        </p>
+
+                        <button class="pt-5">
+                            <a href="#contact" id="hire-btn"
+                            class="relative inline-flex items-center justify-center px-6 py-2
+                            rounded-full border-2 border-[#A27B5C] text-[#A27B5C]
+                            font-semibold tracking-wide
+                            transition-all duration-300
+                            hover:bg-[#A27B5C] hover:text-white
+                            hover:shadow-[0_0_25px_#A27B5C]
+                            overflow-hidden group">
+
+                                <span class="absolute inset-0 rounded-full bg-white opacity-0 group-hover:opacity-20 group-hover:animate-ping"></span>
+
+                                <span class="relative z-10 flex items-center gap-2">
+                                    <i class="fas fa-paper-plane"></i>
+                                    Contact Me
+                                </span>
+                            </a>
+                        </button>
+
+                        <!-- Social Icons -->
+                        <div  class="flex justify-center md:justify-start space-x-6 mt-8">
+
+                            <a href="https://www.facebook.com/share/179W3PvC79/" target="_blank"
+                            class="w-12 h-12 flex items-center justify-center rounded-full border-2 border-[#1877F2] text-[#1877F2] 
+                            transition duration-300 transform hover:scale-110 hover:-translate-y-2 
+                            hover:shadow-[0_0_20px_#1877F2] hover:bg-[#1877F2] hover:text-white animate-bounce">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+
+                            <a href="https://www.instagram.com/drm_amirkhan?igsh=NTFrMmg5YmN5djdu" target="_blank"
+                            class="w-12 h-12 flex items-center justify-center rounded-full border-2 border-pink-500 text-pink-500 
+                            transition duration-300 transform hover:scale-110 hover:-translate-y-2 
+                            hover:shadow-[0_0_20px_#E1306C] hover:bg-gradient-to-r hover:from-pink-500 hover:to-yellow-500 hover:text-white">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/amir-aziz-35b91a2a9?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"
+                            class="w-12 h-12 flex items-center justify-center rounded-full border-2 border-[#0A66C2] text-[#0A66C2] 
+                            transition duration-300 transform hover:scale-110 hover:-translate-y-2 
+                            hover:shadow-[0_0_20px_#0A66C2] hover:bg-[#0A66C2] hover:text-white">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+
+                            <a href="https://github.com/amirkhan6664" target="_blank"
+                            class="w-12 h-12 flex items-center justify-center rounded-full border-2 border-gray-400 text-gray-400 
+                            transition duration-300 transform hover:scale-110 hover:-translate-y-2 
+                            hover:shadow-[0_0_20px_gray] hover:bg-gray-400 hover:text-black">
+                                <i class="fab fa-github"></i>
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <!-- Right Image -->
+                    <div class="w-full md:w-1/2 flex justify-center">
+                        <div class="relative group">
+                            
+                            <!-- Neon Animated Border -->
+                            <div class="absolute -inset-[4px] rounded-full 
+                                bg-gradient-to-r from-[#00f5ff] via-[#A27B5C] to-[#00f5ff]
+                                animate-borderMove blur-sm opacity-80">
+                            </div>
+
+                            <div data-aos="zoom-in-up" class="relative bg-[#1a1a1a] rounded-full p-2">
+                                <img class="h-70 w-70 md:h-80 md:w-80 object-cover rounded-full transition duration-500 group-hover:scale-105" src="Content-image.png" alt="Hero Image">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+    </section>
+
+
+<!-- Hero Section code is End -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- About Section -->
+
+    <section id="about" class="bg-[#393E46] pt-28 pb-10 min-h-screen flex justify-between items-center relative overflow-hidden">
+
+                <!-- About Particles Canvas -->
+                <canvas id="about-particles"></canvas>
+
+                <div class="  flex flex-col  md:flex-row  items-center justify-between w-full relative z-10">
+
+                    <!-- Left Image -->
+                    <div class="w-full md:w-1/2 flex justify-center ">
+                        <img  data-aos="fade-down-right"
+                            class="h-52 w-52 md:h-80 md:w-80 object-cover border-b-2 border-r-2 border-[#A27B5C] rounded-full transition duration-300 hover:scale-105 hover:rotate-6"
+                            src="About-removebg-preview.png" 
+                            alt="About Image">
+                    </div>
+
+                    <!-- Right Content -->
+                    <div  data-aos="fade-down-left" class="w-full p-6  md:w-1/2 md:pl-40 text-center md:text-left mt-8 md:mt-0">
+                        <h3 class="text-2xl md:text-3xl font-bold text-white">About Me,</h3>
+
+                        <p class="text-1xl text-justify line-height-5 mt-4 text-gray-300 leading-relaxed max-w-lg mx-auto md:mx-0">
+                            I’m a graduate student with a B.S. in Software Engineering, and I hold a Diploma in Information Technology (DIT) along with certifications in MS Office. I specialize in Web Development and Web Designing, with hands-on expertise in HTML, CSS, JavaScript, and modern libraries and frameworks such as Bootstrap, Tailwind CSS, React.js, as well as GitHub and Firebase for frontend projects. Beyond technology, I am also certified in sports, reflecting my discipline and teamwork skills. My goal is to continuously grow as a front-end developer, building innovative, user-friendly web applications that combine clean code, performance optimization, and elegant design, while contributing to impactful projects in the tech industry.                    
+                        </p>
+
+                        <button class="mt-5">
+                            <a href="#contact" id="hire-btn" class="relative inline-flex items-center justify-center px-6 py-2
+                                rounded-full border-2 border-[#A27B5C] text-[#A27B5C]
+                                font-semibold tracking-wide
+                                transition-all duration-300
+                                hover:bg-[#A27B5C] hover:text-white
+                                hover:shadow-[0_0_25px_#A27B5C]
+                                overflow-hidden group">
+
+                                <span class="absolute inset-0 rounded-full bg-white opacity-0 group-hover:opacity-20 group-hover:animate-ping"></span>
+
+                                <span class="relative z-10 flex items-center gap-2">
+                                    <i class="fas fa-download"></i>
+                                    Download CV
+                                </span>
+                            </a>
+                        </button>
+
+                        <div class="flex justify-center md:justify-start space-x-6 mt-6 md:mt-8">
+
+                            <!-- Facebook -->
+                            <a href="https://www.facebook.com/share/179W3PvC79/" target="_blank"
+                            class="w-12 h-12 flex items-center justify-center rounded-full border-2 border-[#1877F2] text-[#1877F2] 
+                            transition duration-300 transform hover:scale-110 hover:-translate-y-2 
+                            hover:shadow-[0_0_20px_#1877F2] hover:bg-[#1877F2] hover:text-white">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+
+                            <!-- Instagram -->
+                            <a href="https://www.instagram.com/drm_amirkhan?igsh=NTFrMmg5YmN5djdu" target="_blank"
+                            class="w-12 h-12 flex items-center justify-center rounded-full border-2 border-pink-500 text-pink-500 
+                            transition duration-300 transform hover:scale-110 hover:-translate-y-2 
+                            hover:shadow-[0_0_20px_#E1306C] hover:bg-gradient-to-r hover:from-pink-500 hover:to-yellow-500 hover:text-white">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+
+                            <!-- LinkedIn -->
+                            <a href="https://www.linkedin.com/in/amir-aziz-35b91a2a9?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"
+                            class="w-12 h-12 flex items-center justify-center rounded-full border-2 border-[#0A66C2] text-[#0A66C2] 
+                            transition duration-300 transform hover:scale-110 hover:-translate-y-2 
+                            hover:shadow-[0_0_20px_#0A66C2] hover:bg-[#0A66C2] hover:text-white">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+
+                            <!-- GitHub -->
+                            <a href="https://github.com/amirkhan6664" target="_blank"
+                            class="w-12 h-12 flex items-center justify-center rounded-full border-2 border-gray-400 text-gray-400 
+                            transition duration-300 transform hover:scale-110 hover:-translate-y-2 
+                            hover:shadow-[0_0_20px_gray] hover:bg-gray-400 hover:text-black">
+                                <i class="fab fa-github"></i>
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--  SKILLS SECTION is started -->
+
+    <section id="skills" class="pt-28 pb-20 bg-[#222831] relative overflow-hidden">
+        <div data-aos="flip-left" class="max-w-7xl mx-auto px-6 text-white relative z-10">
+
+                    <!-- Section Header -->
+                    <div class="text-center mb-12">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white">My Skills</h2>
+                    <p class="mt-4 text-gray-400 max-w-xl mx-auto">
+                        I specialize in building responsive, interactive, and modern web applications using cutting-edge technologies. Here are some of my key skills:
+                    </p>
+                    </div>
+
+                    <!-- Skills Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- HTML & CSS -->
+                    <div  class="bg-[#393E46] rounded-xl p-6 flex flex-col items-center transition-transform  transform hover:scale-105  hover:shadow-[0_0_25px_#A27B5C] group relative">
+                        <i class="fab fa-html5 text-[#E34F26] text-5xl mb-4 floating-icon"></i>
+                        <h3 class="text-xl font-semibold mb-4">HTML & CSS</h3>
+                        <div class="w-full bg-gray-700 rounded-full h-4 overflow-hidden">
+                        <div class="bg-[#A27B5C] h-4 w-95 rounded-full transition-all duration-1000"></div>
+                        </div>
+                        <span class="mt-2 text-sm text-gray-300">95% Proficiency</span>
+                    </div>
+
+                    <!-- JavaScript -->
+                    <div  class="bg-[#393E46] rounded-xl p-6 flex flex-col items-center transition-transform transform hover:scale-105 hover:shadow-[0_0_25px_#F7DF1E] group relative">
+                        <i class="fab fa-js-square text-[#F7DF1E] text-5xl mb-4 animate-bounce"></i>
+                        <h3 class="text-xl font-semibold mb-4">JavaScript</h3>
+                        <div class="w-full bg-gray-700 rounded-full h-4 overflow-hidden">
+                        <div class="bg-[#F7DF1E] h-4 w-90 rounded-full transition-all duration-1000"></div>
+                        </div>
+                        <span class="mt-2 text-sm text-gray-300">90% Proficiency</span>
+                    </div>
+
+                    <!-- React.js -->
+                    <div  class="bg-[#393E46] rounded-xl p-6 flex flex-col items-center transition-transform transform hover:scale-105 hover:shadow-[0_0_25px_#61DAFB] group relative">
+                        <i class="fab fa-react text-[#61DAFB] text-5xl mb-4 floating-icon"></i>
+                        <h3 class="text-xl font-semibold mb-4">React.js</h3>
+                        <div class="w-full bg-gray-700 rounded-full h-4 overflow-hidden">
+                        <div class="bg-[#61DAFB] h-4 w-85 rounded-full transition-all duration-1000"></div>
+                        </div>
+                        <span class="mt-2 text-sm text-gray-300">85% Proficiency</span>
+                    </div>
+
+                    <!-- Tailwind CSS -->
+                    <div  class="bg-[#393E46] rounded-xl p-6 flex flex-col items-center transition-transform transform hover:scale-105 hover:shadow-[0_0_25px_#38B2AC] group relative">
+                    <img src="tailwind.png" alt="Tailwind CSS" class="h-10 w-10 rounded-full floating-icon">
+                        
+                        <h3 class="text-xl font-semibold mb-4">Tailwind CSS / Bootstrap</h3>
+                        <div class="w-full bg-gray-700 rounded-full h-4 overflow-hidden  ">
+                        <div class="bg-[#38B2AC] h-4 w-90 rounded-full transition-all duration-1000"></div>
+                        </div>
+                        <span class="mt-2 text-sm text-gray-300">90% Proficiency</span>
+                    </div>
+
+                    <!-- GitHub -->
+                    <div  class="bg-[#393E46] rounded-xl p-6 flex flex-col items-center transition-transform transform hover:scale-105 hover:shadow-[0_0_25px_gray] group relative">
+                        <i class="fab fa-github text-gray-400 text-5xl mb-4 floating-icon"></i>
+                        <h3 class="text-xl font-semibold mb-4">GitHub</h3>
+                        <div class="w-full bg-gray-700 rounded-full h-4 overflow-hidden">
+                        <div class="bg-gray-400 h-4 w-85 rounded-full transition-all duration-1000"></div>
+                        </div>
+                        <span class="mt-2 text-sm text-gray-300">85% Proficiency</span>
+                    </div>
+
+                    <!-- Firebase -->
+                    <div  class="bg-[#393E46] rounded-xl p-6 flex flex-col items-center transition-transform transform hover:scale-105 hover:shadow-[0_0_25px_#FFCA28] group relative">
+                        <i class="fas fa-fire text-[#FFCA28] text-5xl mb-4 floating-icon"></i>
+                        <h3 class="text-xl font-semibold mb-4">Firebase</h3>
+                        <div class="w-full bg-gray-700 rounded-full h-4 overflow-hidden">
+                        <div class="bg-[#FF4500] h-4 w-80 rounded-full transition-all duration-1000"></div>
+                        </div>
+                        <span class="mt-2 text-sm text-gray-300">80% Proficiency</span>
+                    </div>
+
+                    </div>
+        </div>
+
+    <!-- Floating Background Particles -->
+        <canvas id="skills-bg" class="absolute inset-0 w-full h-full z-0"></canvas>
+    </section>
+
+<!--  SKILLS SECTION is started -->
+
+   
+
+
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--  PROJECTS SECTION  -->
+
+<section id="projects" class="pt-28 pb-20 relative overflow-hidden bg-[#393E46]">
+
+    <!-- Floating Particles Background -->
+    <canvas id="projects-particles" class="absolute inset-0 w-full h-full z-0"></canvas>
+
+    <div class="max-w-7xl mx-auto px-6 text-white relative z-10">
+
+        <!-- Section Header -->
+        <div class="text-center mb-12">
+            <h2 class="text-4xl md:text-5xl font-bold text-white">My Projects</h2>
+            <p class="mt-4 text-gray-400 max-w-xl mx-auto">
+                Interactive and modern web projects demonstrating my skills in frontend development.
+            </p>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="flex flex-wrap justify-center gap-8">
+
+            <!-- Project Card 1 -->
+            <div class="w-full sm:w-80 perspective">
+                <div class="project-card relative rounded-xl shadow-lg overflow-hidden transition-transform duration-500 transform hover:scale-105 cursor-pointer">
+
+                    <img src="Project-cards (1).png" alt="Project One" class="w-full h-60 object-cover">
+
+                    <!-- Overlay -->
+                    <div class="project-overlay absolute inset-0 bg-black/70 backdrop-blur-sm flex flex-col justify-center items-center opacity-0 scale-95 translate-y-6 transition-all duration-500 p-4 text-center border-2 border-transparent rounded-xl hover:border-[#A27B5C] shadow-[0_0_25px_#A27B5C]">
+                        
+                        <h3 class="text-2xl font-bold text-[#A27B5C] mb-2">Project One</h3>
+                        <p class="text-gray-300 text-sm mb-4">HTML, CSS, JavaScript, Tailwind CSS</p>
+
+                        <div class="flex space-x-4 justify-center">
+                            <a href="#" target="_blank"
+                               class="ripple relative overflow-hidden px-4 py-2 rounded-full bg-[#A27B5C] hover:bg-white hover:text-[#A27B5C] font-semibold transition">
+                                View
+                            </a>
+                            <a href="#" target="_blank"
+                               class="ripple relative overflow-hidden px-4 py-2 rounded-full bg-gray-700 hover:bg-white hover:text-gray-900 font-semibold transition">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Card 2 -->
+
+             <div class="w-full sm:w-80 perspective">
+                <div class="project-card relative rounded-xl shadow-lg overflow-hidden transition-transform duration-500 transform hover:scale-105 cursor-pointer">
+
+                    <img src="Project-cards (4).png" alt="Project One" class="w-full h-60 object-cover">
+
+                    <!-- Overlay -->
+                    <div class="project-overlay absolute inset-0 bg-black/70 backdrop-blur-sm flex flex-col justify-center items-center opacity-0 scale-95 translate-y-6 transition-all duration-500 p-4 text-center border-2 border-transparent rounded-xl hover:border-[#A27B5C] shadow-[0_0_25px_#A27B5C]">
+                        
+                        <h3 class="text-2xl font-bold text-[#A27B5C] mb-2">Project One</h3>
+                        <p class="text-gray-300 text-sm mb-4">HTML, CSS, JavaScript, Tailwind CSS</p>
+
+                        <div class="flex space-x-4 justify-center">
+                            <a href="#" target="_blank"
+                               class="ripple relative overflow-hidden px-4 py-2 rounded-full bg-[#A27B5C] hover:bg-white hover:text-[#A27B5C] font-semibold transition">
+                                View
+                            </a>
+                            <a href="#" target="_blank"
+                               class="ripple relative overflow-hidden px-4 py-2 rounded-full bg-gray-700 hover:bg-white hover:text-gray-900 font-semibold transition">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Project Card 3 -->
+             <div class="w-full sm:w-80 perspective">
+                <div class="project-card relative rounded-xl shadow-lg overflow-hidden transition-transform duration-500 transform hover:scale-105 cursor-pointer">
+
+                    <img src="Project-cards (6).png" alt="Project One" class="w-full h-60 object-cover">
+
+                    <!-- Overlay -->
+                    <div class="project-overlay absolute inset-0 bg-black/70 backdrop-blur-sm flex flex-col justify-center items-center opacity-0 scale-95 translate-y-6 transition-all duration-500 p-4 text-center border-2 border-transparent rounded-xl hover:border-[#A27B5C] shadow-[0_0_25px_#A27B5C]">
+                        
+                        <h3 class="text-2xl font-bold text-[#A27B5C] mb-2">Project One</h3>
+                        <p class="text-gray-300 text-sm mb-4">HTML, CSS, JavaScript, Tailwind CSS</p>
+
+                        <div class="flex space-x-4 justify-center">
+                            <a href="#" target="_blank"
+                               class="ripple relative overflow-hidden px-4 py-2 rounded-full bg-[#A27B5C] hover:bg-white hover:text-[#A27B5C] font-semibold transition">
+                                View
+                            </a>
+                            <a href="#" target="_blank"
+                               class="ripple relative overflow-hidden px-4 py-2 rounded-full bg-gray-700 hover:bg-white hover:text-gray-900 font-semibold transition">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Project Card 4 -->
+             <div class="w-full sm:w-80 perspective">
+                <div class="project-card relative rounded-xl shadow-lg overflow-hidden transition-transform duration-500 transform hover:scale-105 cursor-pointer">
+
+                    <img src="Project-cards (5).png" alt="Project One" class="w-full h-60 object-cover">
+
+                    <!-- Overlay -->
+                    <div class="project-overlay absolute inset-0 bg-black/70 backdrop-blur-sm flex flex-col justify-center items-center opacity-0 scale-95 translate-y-6 transition-all duration-500 p-4 text-center border-2 border-transparent rounded-xl hover:border-[#A27B5C] shadow-[0_0_25px_#A27B5C]">
+                        
+                        <h3 class="text-2xl font-bold text-[#A27B5C] mb-2">Project One</h3>
+                        <p class="text-gray-300 text-sm mb-4">HTML, CSS, JavaScript, Tailwind CSS</p>
+
+                        <div class="flex space-x-4 justify-center">
+                            <a href="#" target="_blank"
+                               class="ripple relative overflow-hidden px-4 py-2 rounded-full bg-[#A27B5C] hover:bg-white hover:text-[#A27B5C] font-semibold transition">
+                                View
+                            </a>
+                            <a href="#" target="_blank"
+                               class="ripple relative overflow-hidden px-4 py-2 rounded-full bg-gray-700 hover:bg-white hover:text-gray-900 font-semibold transition">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Card 5 -->
+
+             <div class="w-full sm:w-80 perspective">
+                <div class="project-card relative rounded-xl shadow-lg overflow-hidden transition-transform duration-500 transform hover:scale-105 cursor-pointer">
+
+                    <img src="project-appo.png" alt="Project One" class="w-full h-60 object-cover">
+
+                    <!-- Overlay -->
+                    <div class="project-overlay absolute inset-0 bg-black/70 backdrop-blur-sm flex flex-col justify-center items-center opacity-0 scale-95 translate-y-6 transition-all duration-500 p-4 text-center border-2 border-transparent rounded-xl hover:border-[#A27B5C] shadow-[0_0_25px_#A27B5C]">
+                        
+                        <h3 class="text-2xl font-bold text-[#A27B5C] mb-2">Project One</h3>
+                        <p class="text-gray-300 text-sm mb-4">HTML, CSS, JavaScript, Tailwind CSS</p>
+
+                        <div class="flex space-x-4 justify-center">
+                            <a href="#" target="_blank"
+                               class="ripple relative overflow-hidden px-4 py-2 rounded-full bg-[#A27B5C] hover:bg-white hover:text-[#A27B5C] font-semibold transition">
+                                View
+                            </a>
+                            <a href="#" target="_blank"
+                               class="ripple relative overflow-hidden px-4 py-2 rounded-full bg-gray-700 hover:bg-white hover:text-gray-900 font-semibold transition">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+
+             <div class="w-full sm:w-80 perspective">
+                <div class="project-card relative rounded-xl shadow-lg overflow-hidden transition-transform duration-500 transform hover:scale-105 cursor-pointer">
+
+                    <img src="Project-cards (3).png" alt="Project One" class="w-full h-60 object-cover">
+
+                    <!-- Overlay -->
+                    <div class="project-overlay absolute inset-0 bg-black/70 backdrop-blur-sm flex flex-col justify-center items-center opacity-0 scale-95 translate-y-6 transition-all duration-500 p-4 text-center border-2 border-transparent rounded-xl hover:border-[#A27B5C] shadow-[0_0_25px_#A27B5C]">
+                        
+                        <h3 class="text-2xl font-bold text-[#A27B5C] mb-2">Project One</h3>
+                        <p class="text-gray-300 text-sm mb-4">HTML, CSS, JavaScript, Tailwind CSS</p>
+
+                        <div class="flex space-x-4 justify-center">
+                            <a href="#" target="_blank"
+                               class="ripple relative overflow-hidden px-4 py-2 rounded-full bg-[#A27B5C] hover:bg-white hover:text-[#A27B5C] font-semibold transition">
+                                View
+                            </a>
+                            <a href="#" target="_blank"
+                               class="ripple relative overflow-hidden px-4 py-2 rounded-full bg-gray-700 hover:bg-white hover:text-gray-900 font-semibold transition">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+      
+<!--  CONTACT SECTION  -->
+
+    <section id="contact" class="relative bg-[#222831] pt-28 pb-20 overflow-hidden">
+                <!-- Floating Particles Background -->
+                <canvas id="contact-particles" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+
+                <div class="relative max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-12">
+                    
+                    <!-- Left: Contact Info -->
+                    <div data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine" 
+                    class="w-full md:w-1/2 text-center md:text-left text-white space-y-6">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white">Get in Touch</h2>
+                    <p class="text-gray-300 leading-relaxed">
+                        I’m currently open to new opportunities. Whether you have a question, want to collaborate, or hire me, 
+                        feel free to reach out using the form.
+                    </p>
+
+                    <!-- Contact Info Cards -->
+                    <div class="space-y-4 mt-6">
+                        <div class="flex items-center gap-4 bg-[#393E46] p-4 rounded-xl shadow-lg hover:shadow-[#A27B5C]/50 transition">
+                        <i class="fas fa-envelope text-[#A27B5C] text-2xl"></i>
+                        <span>amiraziz6664@gmail.com</span>
+                        </div>
+                        <div class="flex items-center gap-4 bg-[#393E46] p-4 rounded-xl shadow-lg hover:shadow-[#0F828C]/50 transition">
+                        <i class="fas fa-phone-alt text-[#0F828C] text-2xl"></i>
+                        <span>+92 314 9696562</span>
+                        </div>
+                        <div class="flex items-center gap-4 bg-[#393E46] p-4 rounded-xl shadow-lg hover:shadow-[#E1306C]/50 transition">
+                        <i class="fas fa-map-marker-alt text-[#E1306C] text-2xl"></i>
+                        <span>Kohat kpk, Pakistan</span>
+                        </div>
+                    </div>
+
+                    <!-- Social Icons (Hero style) -->
+                    <div class="flex justify-center md:justify-start gap-6 mt-8">
+                        <a href="https://www.facebook.com/share/179W3PvC79/" target="_blank" class="hero-social w-12 h-12 flex items-center justify-center rounded-full border-2 border-[#1877F2] text-[#1877F2] transition duration-300 transform hover:scale-110 hover:-translate-y-2 hover:shadow-[0_0_20px_#1877F2] hover:bg-[#1877F2] hover:text-white animate-bounce">
+                        <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/drm_amirkhan?igsh=NTFrMmg5YmN5djdu" target="_blank" class="hero-social w-12 h-12 flex items-center justify-center rounded-full border-2 border-pink-500 text-pink-500 transition duration-300 transform hover:scale-110 hover:-translate-y-2 hover:shadow-[0_0_20px_#E1306C] hover:bg-gradient-to-r hover:from-pink-500 hover:to-yellow-500 hover:text-white animate-bounce">
+                        <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/amir-aziz-35b91a2a9?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="hero-social w-12 h-12 flex items-center justify-center rounded-full border-2 border-[#0A66C2] text-[#0A66C2] transition duration-300 transform hover:scale-110 hover:-translate-y-2 hover:shadow-[0_0_20px_#0A66C2] hover:bg-[#0A66C2] hover:text-white animate-bounce">
+                        <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/AmirKhan12345" target="_blank" class="hero-social w-12 h-12 flex items-center justify-center rounded-full border-2 border-gray-400 text-gray-400 transition duration-300 transform hover:scale-110 hover:-translate-y-2 hover:shadow-[0_0_20px_gray] hover:bg-gray-400 hover:text-black animate-bounce">
+                        <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                    </div>
+
+                    <!-- Right: Contact Form -->
+                        <div  data-aos="fade-left" data-aos-offset="300" data-aos-easing="ease-in-sine"
+                          class="w-full md:w-1/2 flex justify-center">
+                            <form class="contact-form bg-[#393E46]/90 backdrop-blur-md p-8 rounded-2xl shadow-xl space-y-6 relative overflow-hidden w-full max-w-md">
+
+                                <!-- Name -->
+                                <div class="relative">
+                                <input type="text" id="name" name="name" required
+                                    class="peer w-full bg-transparent border-b-2 border-gray-500 focus:border-[#A27B5C] focus:outline-none text-white py-6 pr-4 placeholder-transparent transition"
+                                    placeholder="Your Name">
+                                <label for="name"
+                                    class="absolute left-0 top-3 text-gray-400 text-base transition-all
+                                        peer-placeholder-shown:top-6
+                                        peer-placeholder-shown:text-gray-500
+                                        peer-placeholder-shown:text-base
+                                        peer-focus:top-0
+                                        peer-focus:text-sm
+                                        peer-focus:text-[#A27B5C]">
+                                    Your Name
+                                </label>
+                                </div>
+
+                                <!-- Email -->
+                                <div class="relative">
+                                <input type="email" id="email" name="email" required
+                                    class="peer w-full bg-transparent border-b-2 border-gray-500 focus:border-[#0F828C] focus:outline-none text-white py-6 pr-4 placeholder-transparent transition"
+                                    placeholder="Your Email">
+                                <label for="email"
+                                    class="absolute left-0 top-3 text-gray-400 text-base transition-all
+                                        peer-placeholder-shown:top-6
+                                        peer-placeholder-shown:text-gray-500
+                                        peer-placeholder-shown:text-base
+                                        peer-focus:top-0
+                                        peer-focus:text-sm
+                                        peer-focus:text-[#0F828C]">
+                                    Your Email
+                                </label>
+                                </div>
+
+                                <!-- Message -->
+                                <div class="relative">
+                                <textarea id="message" name="message" rows="4" required
+                                    class="peer w-full bg-transparent border-b-2 border-gray-500 focus:border-[#E1306C] focus:outline-none text-white py-6 pr-4 placeholder-transparent resize-none transition"
+                                    placeholder="Your Message"></textarea>
+                                <label for="message"
+                                    class="absolute left-0 top-3 text-gray-400 text-base transition-all
+                                        peer-placeholder-shown:top-6
+                                        peer-placeholder-shown:text-gray-500
+                                        peer-placeholder-shown:text-base
+                                        peer-focus:top-0
+                                        peer-focus:text-sm
+                                        peer-focus:text-[#E1306C]">
+                                    Your Message
+                                </label>
+                                </div>
+
+                                <!-- Submit Button -->
+                                <button type="submit"
+                                class="relative inline-flex items-center justify-center px-8 py-3 cursor-pointer   rounded-full border-2 border-[#A27B5C] text-[#A27B5C] font-semibold tracking-wide transition-all duration-300 hover:bg-[#A27B5C] hover:text-white hover:shadow-[0_0_25px_#A27B5C] overflow-hidden group ripple">
+                                <span class="absolute inset-0 rounded-full bg-white opacity-0 group-hover:opacity-20 group-hover:animate-ping"></span>
+                                <span class="relative z-10">Send Message</span>
+                                </button>
+
+                            </form>
+                        </div>
+
+                </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- footer -->
+
+<footer class="bg-[#393E46]/90 backdrop-blur-md text-white mt-16">
+
+    <div class="max-w-7xl mx-auto px-6 py-9 grid md:grid-cols-3 gap-30 text-center md:text-left">
+
+        <!-- About / Logo -->
+        <div class="flex flex-col items-center md:items-start space-y-3">
+            <img src="logo.png" alt="Logo" class="h-20 w-20 rounded-full hover:scale-110 transition-transform cursor-pointer shadow-[0_0_20px_#A27B5C]/40">
+            <p class="text-gray-400 text-sm pt-3">"I craft high-performance, responsive web experiences using the latest web technologies. Our focus is on clean design, efficient code, and seamless interactions, ensuring every visitor gets an intuitive and visually engaging experience."</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="flex flex-col justify-center items-center  md:items-start md:pl-0 sm:pl-0 pl-0 space-y-3 font-semibold text-sm">
+            <h3 class="text-gray-300 text-2xl">Quick Links</h3>
+            <a href="#home" class=" text-gray-400 hover:text-[#A27B5C] pt-2 transition-colors hover:underline hover:underline-offset-2">Home</a>
+            <a href="#about" class="text-gray-400 hover:text-[#A27B5C] transition-colors hover:underline hover:underline-offset-2">About</a>
+            <a href="#skills" class="text-gray-400 hover:text-[#A27B5C] transition-colors hover:underline hover:underline-offset-2">Skills</a>
+            <a href="#projects" class="text-gray-400 hover:text-[#A27B5C] transition-colors hover:underline hover:underline-offset-2">Projects</a>
+            <a href="#contact" class="text-gray-400 hover:text-[#A27B5C] transition-colors hover:underline hover:underline-offset-2">Contact</a>
+        </div>
+
+        <!-- Contact -->
+        <div class="flex flex-col items-center md:items-start space-y-3 text-sm">
+            <h3 class="text-gray-300 text-2xl ">Contact</h3>
+            <p class="text-gray-400 pt-2 ">Email: <a href="mailto:info@example.com" class="hover:text-[#A27B5C] hover:underline">amiraziz6664@gmail.com</a></p>
+            <p class="text-gray-400">Phone: <a href="tel:+1234567890" class="hover:text-[#A27B5C] hover:underline">+92 314 9696562</a></p>
+            <p class="text-gray-400">Location: Kohat kpk, Pakistan</p>
+
+            <div class="flex justify-center md:justify-start space-x-4 mt-4">
+
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/amir.aziz.754" target="_blank"
+                   class="w-10 h-10 flex items-center justify-center rounded-full border-2 border-[#1877F2] text-[#1877F2]
+                   transition duration-300 transform hover:scale-110 hover:-translate-y-1
+                   hover:shadow-[0_0_30px_#1877F2] hover:bg-[#1877F2] hover:text-white">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/drm_amirkhan?igsh=NTFrMmg5YmN5djdu" target="_blank"
+                   class="w-10 h-10 flex items-center justify-center rounded-full border-2 border-pink-500 text-pink-500
+                   transition duration-300 transform hover:scale-110 hover:-translate-y-1
+                   hover:shadow-[0_0_30px_#E1306C] hover:bg-gradient-to-r hover:from-pink-500 hover:to-yellow-500 hover:text-white">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/amir-aziz-35b91a2a9?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"
+                   class="w-10 h-10 flex items-center justify-center rounded-full border-2 border-[#0A66C2] text-[#0A66C2]
+                   transition duration-300 transform hover:scale-110 hover:-translate-y-1
+                   hover:shadow-[0_0_30px_#0A66C2] hover:bg-[#0A66C2] hover:text-white">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+                <!-- GitHub -->
+                <a href="https://github.com/AmirKhan12345" target="_blank"
+                   class="w-10 h-10 flex items-center justify-center rounded-full border-2 border-gray-400 text-gray-400
+                   transition duration-300 transform hover:scale-110 hover:-translate-y-1
+                   hover:shadow-[0_0_30px_gray] hover:bg-gray-400 hover:text-black">
+                    <i class="fab fa-github"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="border-t border-gray-700 mt-4 py-3 text-center text-gray-400 text-xs shadow-[0_0_10px_#A27B5C]/20">
+        &copy; 2026 Amir Aziz. All rights reserved.
+    </div>
+</footer>
+
+
+
+
+
+
+    
+        
+<!-- Link the JavaScript file -->
+    <script src="script.js"></script>
+
+
+
+
+
+
+<!-- Aos animation linked -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init();</script>
+
+</body>
+</html>
